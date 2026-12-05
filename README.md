@@ -1,35 +1,35 @@
 <h1 align="center">Jignesh Lad</h1>
 
 <p align="center">
-  <strong>AI Product Builder · Senior Full-Stack Engineer · Automation Specialist</strong>
+  <strong>Senior Full-Stack Engineer · AI Implementation &amp; Workflow Automation</strong>
 </p>
 
 <p align="center">
-  I turn operational friction into clear, reliable products—across AI systems, automation, web platforms and native mobile experiences.
+  I help small and mid-sized businesses build AI assistants, automate manual work, and connect the tools their teams already use.
 </p>
 
 <p align="center">
   <a href="https://ladjignesh.github.io/">Portfolio</a> ·
-  <a href="https://flowops.ai">FlowOps.ai</a> ·
   <a href="https://www.linkedin.com/in/jignesh-lad/">LinkedIn</a> ·
   <a href="mailto:jl2712429@gmail.com">Email</a>
 </p>
 
 ---
 
+I’m based in Sligo, Ireland, and work on financial reconciliation infrastructure as a contract senior software engineer at Fidelity Investments.
+
 ### What I’m building
 
-- **FlowOps.ai** — intelligent automation and practical AI systems for growing businesses.
 - **J.A.R.V.I.S.** — a private, local-first AI operator for macOS with guarded automation.
+- **OpenClaw Operations** — a beta project exploring agent model routing, cost controls, monitoring, and recovery.
 - **Product platforms** — focused web and mobile products shaped around real workflows.
 
 ### Selected work
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
-| **FlowOps.ai** | Product strategy, automation delivery and operational systems | [flowops.ai](https://flowops.ai) |
 | **Europe Roadbook** | Research-led UX, interactive maps and static web delivery | [Live site](https://ladjignesh.github.io/europe-roadbook/) · [Source](https://github.com/LadJignesh/europe-roadbook) |
-| **Portfolio** | A cohesive public home for an AI product ecosystem | [Live site](https://ladjignesh.github.io/) · [Source](https://github.com/LadJignesh/LadJignesh.github.io) |
+| **Portfolio** | Case studies in AI implementation, workflow automation, and product engineering | [Live site](https://ladjignesh.github.io/) · [Source](https://github.com/LadJignesh/LadJignesh.github.io) |
 | **Chore Champions** | Shared household routines, coordination and progress | [Source](https://github.com/LadJignesh/chores-champions) |
 
 ### Core toolkit
@@ -45,4 +45,4 @@
 
 ---
 
-Based in Ireland and working worldwide. Open to thoughtful product roles, focused consulting and collaborations where strong engineering can create meaningful operational value.
+Open to AI implementation, workflow automation, and software consulting projects.
